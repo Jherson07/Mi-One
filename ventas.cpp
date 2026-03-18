@@ -1,6 +1,7 @@
 #include <iostream>
 using namespace std;
 // VEAMOS EL CAMBIO XDDDDDDDDDDDDDDDDDDDD
+// A ver otro cambio  gatos
 struct vendedor
 {
     int codigo;
